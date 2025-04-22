@@ -7,7 +7,7 @@ Facilitator (1 professor): Faculty member that leads the CoP
 
 Instructors (3-6 professors): Current instructors for the courses
 * Add ideas for the webpages to the project tab with the appropriate tags selected
-* Confirm order of worked priority
+* Set/confirm order of worked priority
 * Provide feedback on changes being made to their course as needed
 
 Manager (1 Graduate TA): Hired as a TA for one of the courses 
@@ -30,3 +30,4 @@ Technical lead (1 Undergraduate TA): Ideally a previous developer
 Developers (3 Undergraduate TAs): one TA per course, must have taken the course and performed well
 * Attend weekly meetings with manager and technical lead 
 * Make changes to the webpages and assign the manager and technical lead as a reviewer
+* General work priority: Issues labeled as priority, comments on pull requests, issues assigned to you, maintenance tasks, addition tasks 
