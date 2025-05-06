@@ -27,6 +27,8 @@
   * Images are in public/xxx/CoursePage 
   * Name image something that makes it clear what it is (ie; if it is a baseball example image, name the image baseball)
   * Must be our own image or an open-source image. The source needs to be listed in the caption. 
+* Branding 
+  * Please follow the hex codes listed here. Images we create should look like the examples included.  
 * Paragraph and font options
   * Show where they are on the page
   * p elements for starting a new paragraph
