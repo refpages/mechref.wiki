@@ -46,4 +46,4 @@ The following software needs to be installed before the first meeting.
 * Understand the process of making changes
 * Know how to create an issue
 * Make a text related changes 
-  ** Bonus: check & correct formulas and links
+  * Bonus: check & correct formulas and links
