@@ -42,3 +42,8 @@ The following software needs to be installed before the first meeting.
 * Tech lead and manager provides support as developers need
 
 ## Developer goals for the week
+
+* Understand the process of making changes
+* Know how to create an issue
+* Make a text related changes 
+  ** Bonus: check & correct formulas and links
