@@ -7,14 +7,14 @@
 
 ## Session 1
 * Troubleshooting page
- * Currently what is here, if you think of more things that could go here, please bring it up in the weekly meeting 
+  * Currently what is here, if you think of more things that could go here, please bring it up in the weekly meeting 
 * Style guide page
- * This is here to provide guidenceon the style of pages, and serve as documentation for how to use components
- * General order of the page
-  * Things to know before creating a page
-  * General format
-  * Paragraph and font options 
-  * General order of components on a page
+  * This is here to provide guidenceon the style of pages, and serve as documentation for how to use components
+  * General order of the page
+    * Things to know before creating a page
+    * General format
+    * Paragraph and font options 
+    * General order of components on a page
 * Components
  * Components are for batch changing different aspects of the a page and to streamline the creating/editing process of pages
  * For TAM 2XX pages, please use our components so the language is consistent between them 
