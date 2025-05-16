@@ -1,1 +1,22 @@
 # Tell a story about what you do 
+
+## Week to week 
+* CBTF 
+  * Have to change the links for when changing pages - don't change file structure on our end 
+  * CBTF.py part of the CBTF script: changing file names, moving files around, changing links, when adding courses, add the course to the course array (line 11ish) 
+  * CBTF.sh does everything: runs command to change and move everything into the PL directories, this gets edited to change the course (line 14 ish), re-run on Sundays  
+  * CBTF scripts folder: CBTF.py is importing things from here  
+
+* New version of a dependency comes out, what is the process for updating this
+  * Have to manually change dependencies unless it breaks: npm update
+  * Website will use new version if one person updates. Everyone will have to update later. Make this a coordinated effort if the update needs to happen. 
+
+* About the pages
+  * Homepage is index.astro
+  * Layout folder determines the layout of every page
+    * BlankBlankLayout.astro: homepage layout
+    * BlankLayout.astro: used on docs and PL docs layout 
+    * CourseMenuLayout.astro: Course home page layout
+    * Layout.astro: all other page layout
+
+* Search: needs to be updated, currently using a library 
