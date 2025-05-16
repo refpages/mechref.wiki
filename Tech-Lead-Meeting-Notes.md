@@ -8,6 +8,7 @@
   * CBTF scripts folder: CBTF.py is importing things from here  
   * Go into each course and sync (in the top navbar) pages > pull from remote git repository (blue button on the left)
   * Automatable but we would have to create the process from scratch 
+  * Documentation / syncing.md for now to sync to PL
 
 * New version of a dependency comes out, what is the process for updating this
   * Have to manually change dependencies unless it breaks: npm update
@@ -28,4 +29,15 @@
 
 # For the new hire
 * Go through style guide
-* Edit a dynamics pages to figure out how things work 
+* Edit a dynamics pages (ie; particle kinetics) to figure out how things work
+*  
+
+# Folders
+* public: any images, animations, interactive plots live here 
+* src: pages
+
+* new mechref page documented on pages, change email Matt West 
+* Fill out non-MechSE dept and another college pages, blank ref has been created - next TechLead first large job  
+
+
+# prariedraw docs: https://www.mechref.org/about/documentation/prairiedraw/
