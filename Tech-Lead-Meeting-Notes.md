@@ -6,6 +6,8 @@
   * CBTF.py part of the CBTF script: changing file names, moving files around, changing links, when adding courses, add the course to the course array (line 11ish) 
   * CBTF.sh does everything: runs command to change and move everything into the PL directories, this gets edited to change the course (line 14 ish), re-run on Sundays  
   * CBTF scripts folder: CBTF.py is importing things from here  
+  * Go into each course and sync (in the top navbar) pages > pull from remote git repository (blue button on the left)
+  * Automatable but we would have to create the process from scratch 
 
 * New version of a dependency comes out, what is the process for updating this
   * Have to manually change dependencies unless it breaks: npm update
@@ -19,4 +21,11 @@
     * CourseMenuLayout.astro: Course home page layout
     * Layout.astro: all other page layout
 
-* Search: needs to be updated, currently using a library 
+* Search: needs to be updated, currently using a library that looks through subtitles and firt 100 words, removes headder and footer from search
+ * dev_tools folder > create_search_index.ipynb: creates a file that the library it looks through, run before CBTF script
+  * src > search.json: library the search bar looks through 
+* tex_to_astro3.py is the latex to .astro file to get it on the page
+
+# For the new hire
+* Go through style guide
+* Edit a dynamics pages to figure out how things work 
